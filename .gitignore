@@ -1,0 +1,14 @@
+# Go build files
+/bin/
+/tmp/
+
+# Go workspace
+*.exe
+*.test
+*.out
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
